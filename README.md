@@ -32,4 +32,4 @@ Extracts low-res embedded textures directly from `.textures` files (PS3). It nam
 
 - PS3 files are big-endian. Supported formats: `0x86` DXT1 (8 bytes/block), `0x88` DXT5 (16 bytes/block), `0xA5` A8R8G8B8 / BGRA (4 bytes/pixel), and any other non-ARGB code as a 16-byte-block DXT variant (DXT3/4/5).
 
-For the full on-disc layout analysis (records, catalogs, embedded data, and the `streamtex` slot model), see `Structural_Comparison.txt`.
+For the full on-disc layout analysis (records, catalogs, embedded data, and the `streamtex` slot model), see `Structural_Comparison.adoc`.
